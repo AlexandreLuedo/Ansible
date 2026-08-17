@@ -1,0 +1,12 @@
+---
+- name: Start and enable chrony deamon
+  ansible.builtin.systemd_service:
+    name: chrony
+    state: started
+    enabled: yes
+# - name: Start & enable firewall deamon
+#   ansible.builtin.systemd_service:
+#     name: firewalld
+#     state: started
+#     enabled: yes
+...

@@ -1,0 +1,9 @@
+---
+- name: Run all main tasks
+  include_tasks: "{{ item }}"
+  loop:
+    - install_packages.yaml
+    - deploy_master_config.yaml
+#     - firewalls_rules.yaml       
+    - start_enable_service.yaml
+...

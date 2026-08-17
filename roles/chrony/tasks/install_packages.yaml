@@ -1,0 +1,18 @@
+---
+- name: Install or verify chrony
+  ansible.builtin.apt:
+    name:
+      - chrony
+    state: present
+# - name: Install firewalld (avec gestion du lock)
+#   apt:
+#     name: firewalld=2.4.0-1
+#     state: present
+#     update_cache: yes
+#     # Attendre jusqu'à 5 minutes (300s) pour obtenir le verrou
+#     lock_timeout: 300
+#   register: apt_action
+#   retries: 3
+#   delay: 10
+#   until: apt_action is success
+...

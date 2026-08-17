@@ -71,4 +71,8 @@ access: "0640"
 is_primary: yes
 is_secondary: none
 #+end_src
-
+** Run command
+#+begin_src bash :eval no
+# Assuming you write and are into the playbook directory
+ansible-playbook path/to/playbook.yaml -i path/to/inventory.yaml -KKC # Lasts flags it's because it need the sudo access
+#+end_src

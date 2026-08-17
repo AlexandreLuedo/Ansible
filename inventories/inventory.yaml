@@ -9,36 +9,36 @@ idrac:
       ansible_host: 192.168.8.64
     ilo_serv5:
       ansible_host: 192.168.8.120
-homelab:
+server:
   hosts:
     serv1:
       ansible_host: 192.168.8.246
       ansible_user: umbrel
-server:
-  hosts:
     serv2:
       ansible_host: 192.168.8.XX
     serv3:
       ansible_host: 192.168.8.164
       ansible_user: hadrien
-security:
-  hosts:
     serv4:
       ansible_host: 192.168.8.XX
 router:
   hosts:
     TL-SG1016DE:
       ansible_host: 192.168.8.125
+    glinet:
+      ansible_host: 192.168.8.1
+      ansible_user: root
 pc:
   hosts:
     pcomarchy:
       ansible_host: 192.168.8.228
       ansible_user: alexandre
-    omarchy:
-      ansible_host: 192.168.8.XX
+    omarchy-laptop:
+      ansible_host: 192.168.8.146
+      ansible_user: hadrien
     mac:
-      ansible_host: 192.168.8.115
-      ansible_user: hadrienklotz
+      ansible_host: 192.168.8.247
+      ansible_user: alexandre
 printer:
   hosts:
     HPD1BD80:

@@ -1,0 +1,14 @@
+---
+# - name: Add firewalls rules
+#   ansible.posix.firewalld:
+#     service: ntp
+#     state: enabled
+#     permanent: true
+#     immediate: true
+#     offline: true
+- name: Add firewalls rules
+  ansible.builtin.command: "{{ item }}"
+  loop:
+    - sudo firewall-cmd --add-service=ntp --permanent
+    - sudo firewall-cmd --reload
+...
