@@ -8,7 +8,7 @@ I split my Ansible projects in tree parts :
 - Roles
 The most important directory is the last one: *Roles*. 
 ** Roles
-You can find a role for all big installations. For now, the better but not perfect one is *pdns*, a role who aim to deploy [[https://www.powerdns.com/][PowerDNS]] instance on a [[https://doc.powerdns.com/authoritative/modes-of-operation.html][authorative]] server using a [[https://duckduckgo.com/?q=PowerDNS%20master%20server&t=ffab&ia=web][sing source of truth]].
+You can find a role for all big installations. For now, the better but not perfect one is *pdns*, a role who aim to deploy [[https://github.com/PowerDNS/][PowerDNS]] instance on a [[https://doc.powerdns.com/authoritative/modes-of-operation.html][authorative]] server using a [[https://en.wikipedia.org/wiki/Single_source_of_truth][single source of truth]].
 After PowerDNS installation, the role will using bind method to write the DNS records following the selected hosts in the inventory (this system use a var and a loops). All DNS records are constantly used and reachables. No old and unusued records.
 
 #+begin_quote
