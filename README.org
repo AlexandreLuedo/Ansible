@@ -1,8 +1,16 @@
 #+title: Ansible
 #+LANGUAGE:en
+I use Ansible to keep my infrastructure reliable and reusable. I can make multiples software installation and configuration on differents hosts (server) at the same time.
+* How this repository work ?
+I split my Ansible projects in tree parts :
+- Inventory
+- Playbooks
+- Roles
+The most important directory is the last one: *Roles*. 
+** Roles
+You can find a role for all big installations. For now, the better but not perfect one is *pdns*, a role who aim to deploy [[https://www.powerdns.com/][PowerDNS]] instance on a [[https://doc.powerdns.com/authoritative/modes-of-operation.html][authorative]] server using a [[https://duckduckgo.com/?q=PowerDNS%20master%20server&t=ffab&ia=web][sing source of truth]].
+After PowerDNS installation, the role will using bind method to write the DNS records following the selected hosts in the inventory (this system use a var and a loops). All DNS records are constantly used and reachables. No old and unusued records.
+
 #+begin_quote
-[!WARNING]
-I'm new to Ansible and all this server management stuff.
+All roles are idempotent and for the majority are passed trough [[https://www.yamllint.com/][Yamllint]].
 #+end_quote
-* Why ?
-This repo store my *playbooks* & *roles* for security reason. And also to invite some friends :) to show off my progression.
