@@ -1,7 +1,0 @@
----
-keepalived_config_path: /etc/keepalived
-processus:
-virtual_router_id: 51
-auth_type: PASS
-auth_pass: 54654
-...

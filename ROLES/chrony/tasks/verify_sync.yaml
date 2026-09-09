@@ -1,4 +1,0 @@
----
-- Name: Verify the synchronisation
-  ansible.builtin.command: chronyc tracking
-...

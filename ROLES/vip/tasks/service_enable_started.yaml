@@ -1,7 +1,0 @@
----
-- name: Start & enable systemctl service for the module
-  ansible.builtin.systemd_service:
-    name: systemd-networkd
-    state: start
-    enabled: true
-...
